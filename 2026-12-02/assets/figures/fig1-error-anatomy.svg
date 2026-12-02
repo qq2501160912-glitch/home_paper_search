@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="78" y="26" font-size="17" font-weight="600" fill="#1a202c">图 1  误差解剖：四种「上限」不是同一个数</text>
+<text x="78" y="46" font-size="12" fill="#4a5568">同一任务上，不同方法给出的「误差下限」相差一个数量级；报告必须声明用的是哪一种</text>
+<text x="78" y="99" font-size="12" fill="#2d3748">① 测试集观测误差（当前模型）</text>
+<rect x="288" y="82" width="302.6" height="24" fill="#2b6cb0" opacity="0.82" rx="2"/>
+<text x="598.6" y="99" font-size="12" fill="#1a202c">0.5549</text>
+<text x="78" y="145" font-size="12" fill="#2d3748">② 该模型族的饱和点（学习曲线外推）</text>
+<rect x="288" y="128" width="15.1" height="24" fill="#c53030" opacity="0.82" rx="2"/>
+<text x="311.1" y="145" font-size="12" fill="#1a202c">0.0277</text>
+<text x="78" y="191" font-size="12" fill="#2d3748">③ 重复观测推出的不可约误差 0.8σ</text>
+<rect x="288" y="174" width="222.8" height="24" fill="#2f855a" opacity="0.82" rx="2"/>
+<text x="518.8" y="191" font-size="12" fill="#1a202c">0.4085</text>
+<text x="78" y="237" font-size="12" fill="#2d3748">④ 标签噪声下界（示例值，须实测）</text>
+<rect x="288" y="220" width="65.4" height="24" fill="#b7791f" opacity="0.82" rx="2"/>
+<text x="361.4" y="237" font-size="12" fill="#1a202c">0.1200</text>
+<line x1="288" y1="76" x2="288" y2="266" stroke="#a0aec0" stroke-width="1"/>
+<text x="78" y="300" font-size="11.5" fill="#4a5568">② 是模型族极限（加大数据可逼近），③ 是数据物理极限（任何模型都越不过）；② &lt; ③ 说明外推被小样本噪声带偏。</text>
+<text x="78" y="322" font-size="11.5" fill="#4a5568">报告口径：准确率上限 ≈ 1 − ③，而 ① 与 ③ 的差距才是「还能优化多少」。</text>
+</svg>

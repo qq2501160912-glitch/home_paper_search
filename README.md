@@ -48,6 +48,12 @@ home_paper_search/
     assets/
       shade_math.py                       # 解析量级表（四族竞争价分布 -> 弹性 -> 折价因子）
       sim_market.py                       # 三组可复现仿真（折价决策/因子系数偏误/竞争-折价弹性）
+  2026-12-02/
+    00-prediction-error-ceiling-credibility.md   # 误差上限与可信度：从房价到 DSP 最低竞胜价
+    assets/
+      error_ceiling_toolkit.py            # 误差下限估计工具箱（Cover-Hart/重复观测/幂律/保形/ACI/删失 Tobit/CUSUM），九组实验
+      make_figures.py                     # 生成报告引用的 5 张 SVG 图
+      figures/fig1..fig5-*.svg            # 误差解剖、学习曲线、保形覆盖率、选择偏差、漂移检测
 ```
 
 每个 `.md` 是一次检索/保存的批次报告，包含论文表格与完整摘要；
@@ -63,6 +69,7 @@ home_paper_search/
 | 2026-10-30 | DSP 竞价应对策略调研：算法方向、工业实践与落地路径 | [正文](2026-10-30/00-dsp-bidding-response-strategy.md) · [PDF 全文](2026-10-30/dsp-bidding-response-strategy.pdf)（19 页，公式 KaTeX 渲染）· [配套代码](2026-10-30/assets/bid_strategy_toolkit.py)（删失估计 / 折价 / 控制器，5 组仿真，仅依赖 numpy） |
 | 2026-11-06 | 主流广告平台与竞价市场博弈综述：DSP / UAC 深度调研 | [正文](2026-11-06/00-ad-platforms-dsp-uac-survey.md) · [PDF 全文](2026-11-06/ad-platforms-dsp-uac-survey.pdf)（19 页，含 5 张仿真图）· [配套代码](2026-11-06/assets/roi_bidding_sim.py)（5 组仿真，仅依赖 numpy） |
 | 2026-11-18 | 一价竞价中的市场竞争强度：可解释因子、量级与只用市场信息的博弈策略 | [正文](2026-11-18/00-first-price-market-competition.md)（37 个因子 + 28 个新因子、56 篇文献、三轴分类、40 张方法卡、15 个实验）· [解析脚本](2026-11-18/assets/shade_math.py) · [仿真](2026-11-18/assets/sim_market.py)（三组实验，仅标准库） |
+| 2026-12-02 | 预测任务的误差上限与可信度：从房价预测到 DSP 最低竞胜价的评估方法论 | [正文](2026-12-02/00-prediction-error-ceiling-credibility.md)（四种"上限"的区分、六类下限估计器、截断偏差与删失 Tobit、时间维度协议、单条可信度规范）· [工具箱](2026-12-02/assets/error_ceiling_toolkit.py)（九组实验，仅标准库）· [绘图](2026-12-02/assets/make_figures.py)（5 张 SVG） |
 
 ## 同步方式
 

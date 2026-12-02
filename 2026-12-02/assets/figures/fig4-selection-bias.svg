@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="78" y="26" font-size="17" font-weight="600" fill="#1a202c">图 4  选择偏差：只看得见的那些成交价</text>
+<text x="78" y="46" font-size="12" fill="#4a5568">朴素观测均值把市场价低估三成；IPW 修不了截断，删失 Tobit 才对齐真值</text>
+<line x1="78" y1="378" x2="726" y2="378" stroke="#4a5568" stroke-width="1.2"/>
+<line x1="78" y1="378" x2="78" y2="56" stroke="#4a5568" stroke-width="1.2"/>
+<line x1="159.0" y1="378" x2="159.0" y2="383" stroke="#4a5568"/>
+<text x="159.0" y="397" font-size="11" fill="#4a5568" text-anchor="middle">1</text>
+<line x1="321.0" y1="378" x2="321.0" y2="383" stroke="#4a5568"/>
+<text x="321.0" y="397" font-size="11" fill="#4a5568" text-anchor="middle">2</text>
+<line x1="483.0" y1="378" x2="483.0" y2="383" stroke="#4a5568"/>
+<text x="483.0" y="397" font-size="11" fill="#4a5568" text-anchor="middle">3</text>
+<line x1="645.0" y1="378" x2="645.0" y2="383" stroke="#4a5568"/>
+<text x="645.0" y="397" font-size="11" fill="#4a5568" text-anchor="middle">4</text>
+<line x1="73" y1="378.0" x2="78" y2="378.0" stroke="#4a5568"/>
+<line x1="78" y1="378.0" x2="726" y2="378.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="69" y="382.0" font-size="11" fill="#4a5568" text-anchor="end">0.000</text>
+<line x1="73" y1="296.6" x2="78" y2="296.6" stroke="#4a5568"/>
+<line x1="78" y1="296.6" x2="726" y2="296.6" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="69" y="300.6" font-size="11" fill="#4a5568" text-anchor="end">0.025</text>
+<line x1="73" y1="218.4" x2="78" y2="218.4" stroke="#4a5568"/>
+<line x1="78" y1="218.4" x2="726" y2="218.4" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="69" y="222.4" font-size="11" fill="#4a5568" text-anchor="end">0.049</text>
+<line x1="73" y1="137.0" x2="78" y2="137.0" stroke="#4a5568"/>
+<line x1="78" y1="137.0" x2="726" y2="137.0" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="69" y="141.0" font-size="11" fill="#4a5568" text-anchor="end">0.074</text>
+<line x1="73" y1="55.6" x2="78" y2="55.6" stroke="#4a5568"/>
+<line x1="78" y1="55.6" x2="726" y2="55.6" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="69" y="59.6" font-size="11" fill="#4a5568" text-anchor="end">0.099</text>
+<text x="402.0" y="418" font-size="12" fill="#2d3748" text-anchor="middle">价格（元）</text>
+<text x="18" y="217.0" font-size="12" fill="#2d3748" text-anchor="middle" transform="rotate(-90 18 217.0)">占全部拍卖的比例</text>
+<rect x="78.0" y="352.7" width="18.6" height="25.3" fill="#4a5568" opacity="0.45"/>
+<rect x="97.4" y="352.7" width="18.6" height="25.3" fill="#c53030" opacity="0.75"/>
+<rect x="118.5" y="297.0" width="18.6" height="81.0" fill="#4a5568" opacity="0.45"/>
+<rect x="137.9" y="297.0" width="18.6" height="81.0" fill="#c53030" opacity="0.75"/>
+<rect x="159.0" y="207.0" width="18.6" height="171.0" fill="#4a5568" opacity="0.45"/>
+<rect x="178.4" y="207.0" width="18.6" height="171.0" fill="#c53030" opacity="0.75"/>
+<rect x="199.5" y="141.9" width="18.6" height="236.1" fill="#4a5568" opacity="0.45"/>
+<rect x="218.9" y="145.0" width="18.6" height="233.0" fill="#c53030" opacity="0.75"/>
+<rect x="240.0" y="102.5" width="18.6" height="275.5" fill="#4a5568" opacity="0.45"/>
+<rect x="259.4" y="119.7" width="18.6" height="258.3" fill="#c53030" opacity="0.75"/>
+<rect x="280.5" y="107.5" width="18.6" height="270.5" fill="#4a5568" opacity="0.45"/>
+<rect x="299.9" y="167.7" width="18.6" height="210.3" fill="#c53030" opacity="0.75"/>
+<rect x="321.0" y="98.0" width="18.6" height="280.0" fill="#4a5568" opacity="0.45"/>
+<rect x="340.4" y="220.6" width="18.6" height="157.4" fill="#c53030" opacity="0.75"/>
+<rect x="361.5" y="117.0" width="18.6" height="261.0" fill="#4a5568" opacity="0.45"/>
+<rect x="380.9" y="279.8" width="18.6" height="98.2" fill="#c53030" opacity="0.75"/>
+<rect x="402.0" y="145.9" width="18.6" height="232.1" fill="#4a5568" opacity="0.45"/>
+<rect x="421.4" y="306.1" width="18.6" height="71.9" fill="#c53030" opacity="0.75"/>
+<rect x="442.5" y="163.6" width="18.6" height="214.4" fill="#4a5568" opacity="0.45"/>
+<rect x="461.9" y="305.2" width="18.6" height="72.8" fill="#c53030" opacity="0.75"/>
+<rect x="483.0" y="196.6" width="18.6" height="181.4" fill="#4a5568" opacity="0.45"/>
+<rect x="502.4" y="323.3" width="18.6" height="54.7" fill="#c53030" opacity="0.75"/>
+<rect x="523.5" y="231.4" width="18.6" height="146.6" fill="#4a5568" opacity="0.45"/>
+<rect x="542.9" y="336.4" width="18.6" height="41.6" fill="#c53030" opacity="0.75"/>
+<rect x="564.0" y="254.5" width="18.6" height="123.5" fill="#4a5568" opacity="0.45"/>
+<rect x="583.4" y="359.9" width="18.6" height="18.1" fill="#c53030" opacity="0.75"/>
+<rect x="604.5" y="268.5" width="18.6" height="109.5" fill="#4a5568" opacity="0.45"/>
+<rect x="623.9" y="369.4" width="18.6" height="8.6" fill="#c53030" opacity="0.75"/>
+<rect x="645.0" y="291.2" width="18.6" height="86.8" fill="#4a5568" opacity="0.45"/>
+<rect x="664.4" y="373.0" width="18.6" height="5.0" fill="#c53030" opacity="0.75"/>
+<rect x="685.5" y="286.6" width="18.6" height="91.4" fill="#4a5568" opacity="0.45"/>
+<rect x="704.9" y="376.2" width="18.6" height="1.8" fill="#c53030" opacity="0.75"/>
+<line x1="473.0" y1="56" x2="473.0" y2="378" stroke="#4a5568" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="478.0" y="70" font-size="11" fill="#4a5568">真值均值 2.94</text>
+<line x1="299.5" y1="56" x2="299.5" y2="378" stroke="#c53030" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="304.5" y="70" font-size="11" fill="#c53030">观测均值 1.87</text>
+<line x1="469.1" y1="56" x2="469.1" y2="378" stroke="#2f855a" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="474.1" y="70" font-size="11" fill="#2f855a">Tobit 校正 2.91</text>
+<line x1="94" y1="312" x2="116" y2="312" stroke="#4a5568" stroke-width="2.5"/>
+<text x="123" y="316" font-size="11.5" fill="#2d3748">真实竞争价分布（全部拍卖）</text>
+<line x1="94" y1="331" x2="116" y2="331" stroke="#c53030" stroke-width="2.5"/>
+<text x="123" y="335" font-size="11.5" fill="#2d3748">观测到的成交价（仅赢）</text>
+</svg>
