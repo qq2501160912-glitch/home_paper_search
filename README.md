@@ -100,6 +100,7 @@ python build_pdf.py      # 拼 HTML + Headless Chrome 导出 PDF
 | 文件 | 说明 |
 |---|---|
 | 搜索_推荐_广告_三域学习报告.md | 主报告 v2.1：4 部分 15 章 + 4 附录，含 40 题自测题库与修订记录 |
+| 搜索_推荐_广告_三域学习报告.pdf | 主报告 PDF 版（69 页，WeasyPrint 生成，含页码） |
 | 搜索_推荐_广告_三域学习报告_核验检查报告.md | 独立核验报告：结构/交叉引用/论文 ID/格式四项核验与遗留说明 |
 | search_advertising_paper_map.md | 广告域学术笔记（80+ 篇论文地图 + 来源清单） |
 | search_ads_research_notes.md | 广告域工业调研笔记（10 大主题 + 71 条来源） |
